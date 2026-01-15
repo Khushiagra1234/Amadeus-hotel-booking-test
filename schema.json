@@ -1,0 +1,181 @@
+{
+  "hotelId": "MCLONGHM",
+
+  "name": "Marriott London Hotel",
+  "chainCode": "MC",
+  "chainName": "Marriott",
+  "brandCode": "MC",
+
+  "cityCode": "LON",
+  "cityName": "London",
+  "countryCode": "GB",
+  "countryName": "United Kingdom",
+
+  "rating": 5,
+  "isActive": true,
+  "hotelSource": "DIRECTCHAIN",
+
+  "geo": {
+    "type": "point",
+    "coordinates": [-0.1278, 51.5074]
+  },
+
+  "amenityCodes": ["WIFI", "SWIMMING_POOL", "TV", "MINIBAR"],
+  "serviceCodes": ["AIRPORT_SHUTTLE", "LAUNDRY", "BREAKFAST"],
+  "roomTypeCodes": ["STD", "DEL"],
+  "roomCategories": ["STANDARD_ROOM", "DELUXE_ROOM"],
+  "bedTypes": ["QUEEN", "KING"],
+
+  "maxAdults": 2,
+  "maxChildren": 2,
+  "maxOccupancy": 4,
+  "minRoomArea": 25,
+  "maxRoomArea": 35,
+
+  "boardTypes": ["ROOM_ONLY", "BREAKFAST", "HALF_BOARD", "FULL_BOARD"],
+
+  "searchText": "Marriott London Hotel Luxury 5-star hotel in the heart of London Oxford Street Westminster United Kingdom Free WiFi Swimming Pool Deluxe Room Standard Room Airport Shuttle Breakfast",
+
+  "popularityScore": 1250,
+  "lastUpdated": "2026-01-12T10:30:00Z",
+
+  "details": {
+    "iataCode": "LON",
+    "location": {
+      "lat": 51.5074,
+      "lon": -0.1278
+    },
+
+    "address": {
+      "lines": ["123 Oxford Street", "Westminster"],
+      "postalCode": "W1D 1LL",
+      "countryCode": "GB"
+    },
+
+    "description": "Luxury 5-star hotel in the heart of London offering world-class service and amenities",
+    "termsAndConditions": "Check-in from 3 PM, check-out by 11 AM. Cancellation policies vary by rate.",
+
+    "media": [
+      {
+        "id": "IMG001",
+        "type": "IMAGE",
+        "href": "https://images.example.com/hotels/mclonghm/exterior-001.jpg",
+        "category": "EXTERIOR",
+        "title": "Hotel Exterior View",
+        "caption": "Main entrance of Marriott London Hotel",
+        "sortOrder": 1
+      },
+      {
+        "id": "IMG002",
+        "type": "IMAGE",
+        "href": "https://images.example.com/hotels/mclonghm/lobby-001.jpg",
+        "category": "LOBBY",
+        "title": "Lobby",
+        "caption": "Elegant hotel lobby with marble floors",
+        "sortOrder": 2
+      }
+    ],
+
+    "amenities": [
+      {
+        "code": "WIFI",
+        "description": "Complimentary high-speed WiFi throughout the hotel",
+        "amenityType": "Internet",
+        "isChargeable": false
+      },
+      {
+        "code": "SWIMMING_POOL",
+        "description": "Indoor heated swimming pool open 24/7",
+        "amenityType": "Recreation",
+        "isChargeable": false
+      }
+    ],
+
+    "roomTypes": [
+      {
+        "code": "STD",
+        "name": "Standard Room",
+        "description": "Comfortable room with modern amenities",
+        "category": "STANDARD_ROOM",
+        "bedType": "QUEEN",
+        "beds": 1,
+        "maxOccupancy": {
+          "adults": 2,
+          "children": 1,
+          "total": 3
+        },
+        "dimensions": {
+          "area": 25,
+          "areaUnit": "SQUARE_METER"
+        },
+        "media": [
+          {
+            "id": "ROOM_STD_001",
+            "href": "https://images.example.com/hotels/mclonghm/rooms/standard-001.jpg",
+            "category": "GUEST_ROOM",
+            "title": "Standard Room"
+          }
+        ]
+      },
+      {
+        "code": "DEL",
+        "name": "Deluxe Room",
+        "description": "Spacious room with premium amenities and city views",
+        "category": "DELUXE_ROOM",
+        "bedType": "KING",
+        "beds": 1,
+        "maxOccupancy": {
+          "adults": 2,
+          "children": 2,
+          "total": 4
+        },
+        "dimensions": {
+          "area": 35,
+          "areaUnit": "SQUARE_METER"
+        }
+      }
+    ],
+
+    "services": [
+      {
+        "code": "AIRPORT_SHUTTLE",
+        "description": "Airport transfer service",
+        "isChargeable": true,
+        "pricingMethod": "PER_TRIP"
+      },
+      {
+        "code": "LAUNDRY",
+        "description": "Laundry and dry cleaning service",
+        "isChargeable": true,
+        "pricingMethod": "PER_ITEM"
+      },
+      {
+        "code": "BREAKFAST",
+        "description": "Continental breakfast buffet",
+        "isChargeable": true,
+        "pricingMethod": "PER_PERSON"
+      }
+    ],
+
+    "policies": {
+      "checkInTime": "15:00:00",
+      "checkOutTime": "11:00:00",
+      "checkInDescription": "Check-in starts at 3:00 PM. Early check-in subject to availability.",
+      "checkOutDescription": "Check-out by 11:00 AM. Late check-out available for additional fee.",
+      "policyDescriptions": [
+        "Valid photo ID and credit card required at check-in",
+        "Pets not allowed",
+        "Smoking prohibited in all rooms",
+        "Children 12 and under stay free when using existing bedding"
+      ]
+    },
+
+    "metadata": {
+      "dupeId": "700031508",
+      "firstIndexedAt": "2025-12-01T00:00:00Z",
+      "lastSyncedAt": "2026-01-12T10:30:00Z",
+      "timesSearched": 1250,
+      "totalOffers": 45
+    }
+  }
+}
